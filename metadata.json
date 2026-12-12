@@ -1,0 +1,6 @@
+{
+  "name": "ChromaTail",
+  "description": "Extract prominent hex color palettes from uploaded photos with draggable sample pins, live UI preview, WCAG contrast checking, and one-click Tailwind CSS v4 & v3 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
